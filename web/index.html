@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en" style="background-color:#141414;color:#F4F4F5;">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#141414" />
+  <meta name="color-scheme" content="dark" />
+  <title>Naklon — Free, Open-Source Student Notepad</title>
+  <meta name="description" content="Free, open-source, ad-free student notepad for Android and Web with Markdown, LaTeX math, unlimited local storage, and user-owned Google Drive sync." />
+  <link rel="icon" type="image/png" href="naklon_logo.png" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #141414;
+      --surface: #1A1A1D;
+      --border: #2A2A2E;
+      --text: #F4F4F5;
+      --muted: #A1A1AA;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+      min-height: 100vh;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem 1.25rem;
+    }
+
+    main {
+      width: 100%;
+      max-width: 720px;
+      border: 1px solid var(--border);
+      background-color: var(--surface);
+      padding: 3rem 2rem;
+      border-radius: 8px;
+      text-align: center;
+    }
+
+    .logo-wrap {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 112px;
+      height: 112px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background-color: #FFFFFF;
+      padding: 10px;
+      margin-bottom: 1.5rem;
+    }
+
+    .logo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 5vw, 2.75rem);
+      font-weight: 700;
+      letter-spacing: -0.04em;
+      color: var(--text);
+      margin-bottom: 0.75rem;
+    }
+
+    .tagline {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 520px;
+      margin: 0 auto 2rem;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      justify-content: center;
+      margin-bottom: 2.25rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.75rem 1.5rem;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: opacity 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn:hover {
+      opacity: 0.88;
+    }
+
+    .btn-primary {
+      background-color: var(--text);
+      color: var(--bg);
+      border: 1px solid var(--text);
+    }
+
+    .btn-secondary {
+      background-color: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 0.75rem;
+      text-align: left;
+      margin-top: 1rem;
+    }
+
+    .card {
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1rem;
+    }
+
+    .card h2 {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 0.25rem;
+    }
+
+    .card p {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    footer {
+      margin-top: 1.75rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      justify-content: center;
+    }
+
+    footer a {
+      color: var(--muted);
+      text-decoration: none;
+      border-bottom: 1px solid var(--border);
+    }
+
+    footer a:hover {
+      color: var(--text);
+      border-bottom-color: var(--text);
+    }
+  </style>
+</head>
+<body style="background-color:#141414;color:#F4F4F5;">
+  <main>
+    <div class="logo-wrap">
+      <img src="naklon_logo.png" alt="Naklon logo" />
+    </div>
+    <h1>Naklon</h1>
+    <p class="tagline">
+      A free, open-source, ad-free student notepad. Write in Markdown with LaTeX math,
+      store unlimited notes offline, and sync privately to your own Google Drive.
+    </p>
+
+    <div class="actions">
+      <a class="btn btn-primary" href="https://github.com/SpandanBiswaz/Naklon/releases/latest">
+        Download APK
+      </a>
+      <a class="btn btn-secondary" href="https://github.com/SpandanBiswaz/Naklon">
+        GitHub
+      </a>
+    </div>
+
+    <section class="features" aria-label="Key features">
+      <div class="card">
+        <h2>Local-First Storage</h2>
+        <p>Room DB + local WebP attachments. Zero paywalls, zero ads, works offline.</p>
+      </div>
+      <div class="card">
+        <h2>Markdown + LaTeX</h2>
+        <p>Checklists, code blocks, instant fuzzy search, and clean math rendering.</p>
+      </div>
+      <div class="card">
+        <h2>Own Your Sync</h2>
+        <p>Uses only the non-sensitive <code>drive.file</code> scope inside a <code>Naklon/</code> folder.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>MIT Licensed</span>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="https://github.com/SpandanBiswaz/Naklon/releases">Releases</a>
+  </footer>
+
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js").catch(() => {});
+      });
+    }
+  </script>
+</body>
+</html>

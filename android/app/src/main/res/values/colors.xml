@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="naklon_background">#141414</color>
+    <color name="naklon_splash_black">#000000</color>
+    <color name="naklon_surface">#1A1A1D</color>
+    <color name="naklon_border">#2A2A2E</color>
+    <color name="naklon_text_primary">#F4F4F5</color>
+    <color name="naklon_text_muted">#A1A1AA</color>
+    <color name="ic_launcher_background">#141414</color>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Naklon" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/naklon_background</item>
+        <item name="android:statusBarColor">@color/naklon_background</item>
+        <item name="android:navigationBarColor">@color/naklon_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+
+    <style name="Theme.Naklon.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/naklon_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_naklon_logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.Naklon</item>
+    </style>
+</resources>
